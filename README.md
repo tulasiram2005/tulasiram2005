@@ -18,7 +18,10 @@ I’m a final-year Computer Science and Engineering student at SRMIST. I like bu
 
 ## Tech Stack
 
-![Technology logos by group: Python, C++, TypeScript and JavaScript; scikit-learn, NumPy, pandas and MediaPipe; React, Next.js, Node.js and FastAPI; PostgreSQL, Supabase and SQL.](assets/tech-stack-logos.svg)
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/tech-stack-mobile.svg">
+  <img src="assets/tech-stack-wide.svg" width="758" alt="Technology logos: Python, C++, TypeScript and JavaScript; scikit-learn, NumPy, pandas and MediaPipe; React, Next.js, Node.js and FastAPI; PostgreSQL, Supabase and SQL.">
+</picture>
 
 I also use **SHAP** for explainability and **GitHub Pages**, **Vercel**, and **Netlify** to publish demos.
 
@@ -30,6 +33,6 @@ I also use **SHAP** for explainability and **GitHub Pages**, **Vercel**, and **N
 
 ## GitHub Activity
 
-![GitHub contribution calendar for December 21, 2025 through December 20, 2026. One square per day; brighter green means more contributions.](assets/contributions-2026-12-20.svg)
+[![Public GitHub activity, October to December 2026: 18 of 31 days in October, 23 of 30 in November, and 9 of 20 in December through the 20th.](assets/activity-active-days.svg)](https://github.com/tulasiram2005#year-link-2026)
 
-Public activity snapshot, not a live counter. [Live contribution graph](https://github.com/tulasiram2005#year-link-2026) · [Achievements](https://github.com/tulasiram2005?tab=achievements)
+[Live contribution graph](https://github.com/tulasiram2005#year-link-2026) · [Achievements](https://github.com/tulasiram2005?tab=achievements)
