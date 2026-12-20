@@ -12,19 +12,26 @@
 
 I’m a final-year Computer Science and Engineering student at SRMIST. I like building AI tools that make it easy to see why they gave an answer and test whether it holds up. At Samsung PRISM, I worked on GenAI that runs on-device. I’m open to AI and ML engineering roles across India.
 
-## Tech Stack
-
-<picture>
-  <source media="(max-width: 720px)" srcset="assets/stack-mobile.svg">
-  <img src="assets/stack-desktop.svg" width="758" alt="Languages: Python, C++, TypeScript, JavaScript, SQL. AI and agents: LangGraph, CrewAI, Ollama, MediaPipe. ML and research: scikit-learn, NumPy, pandas, SHAP. Web and APIs: React, Next.js, Node.js, FastAPI. Data and MLOps: PostgreSQL, Supabase, Databricks, Spark, MLflow.">
-</picture>
-
-**Tools:** Git and GitHub · GitHub Actions · Docker · CMake and Ninja · Jupyter
-
 ## Research & Recognition
 
 - **ThyroXAI:** First-author [IEEE paper](https://doi.org/10.1109/AIKIIE69997.2026.11708418) on explainable prediction of thyroid cancer recurrence. Recognized as Best Paper Presenter at IEEE AIKIIE.
 - **Industry certifications:** [SRMIST School of Computing](https://lnkd.in/p/gKxcgSSF) featured me for completing ten industry certifications.
+
+## Tech Stack
+
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/stack-jewel-mobile.svg">
+  <img src="assets/stack-jewel-desktop.svg" width="728" alt="Languages: Python, C++, TypeScript, JavaScript, SQL. AI and agents: LangGraph, CrewAI, Ollama, MediaPipe. ML and research: scikit-learn, NumPy, pandas, SHAP. Web and APIs: React, Next.js, Node.js, FastAPI. Data and MLOps: PostgreSQL, Supabase, Databricks, Spark, MLflow.">
+</picture>
+
+**See the AI tools in context:** [LangGraph and CrewAI roles](https://github.com/tulasiram2005/HealthRoute-AI-Agentic-RAG-for-Medical-Desert-Intelligence#what-is-included) · [Ollama integration notes](https://github.com/tulasiram2005/evidence-room/blob/main/docs/PROVIDERS.md) · [MediaPipe on Android](https://github.com/tulasiram2005/GENAI-Android-App-Mediapipe-Solution)
+
+**Tools:** Git and GitHub · GitHub Actions · Docker · CMake and Ninja · Jupyter
+
+## Leadership & Community
+
+- Led corporate finance and outreach for [Hyperloopin](https://tulasi-ram-portfolio.vercel.app/#community), helping the team find and approach sponsors.
+- Headed the Discipline domain’s event management committee in [SRMIST’s Directorate of Student Affairs](https://tulasi-ram-portfolio.vercel.app/#community).
 
 ## GitHub Activity
 
