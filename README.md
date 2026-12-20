@@ -10,29 +10,24 @@
 
 ## About Me
 
-I’m a final-year Computer Science and Engineering student at SRMIST. I like building AI tools that make it easy to see why they gave an answer and test whether it holds up.
-
-- I worked on **on-device GenAI** with Samsung PRISM.
-- I’m the first author of **ThyroXAI**, an [IEEE paper](https://doi.org/10.1109/AIKIIE69997.2026.11708418) on explainable prediction of thyroid cancer recurrence.
-- I’m open to **AI and ML engineering roles** across India.
+I’m a final-year Computer Science and Engineering student at SRMIST. I like building AI tools that make it easy to see why they gave an answer and test whether it holds up. At Samsung PRISM, I worked on GenAI that runs on-device. I’m open to AI and ML engineering roles across India.
 
 ## Tech Stack
 
 <picture>
-  <source media="(max-width: 720px)" srcset="assets/tech-stack-mobile.svg">
-  <img src="assets/tech-stack-wide.svg" width="758" alt="Technology logos: Python, C++, TypeScript and JavaScript; scikit-learn, NumPy, pandas and MediaPipe; React, Next.js, Node.js and FastAPI; PostgreSQL, Supabase and SQL.">
+  <source media="(max-width: 720px)" srcset="assets/stack-mobile.svg">
+  <img src="assets/stack-desktop.svg" width="758" alt="Languages: Python, C++, TypeScript, JavaScript, SQL. AI and agents: LangGraph, CrewAI, Ollama, MediaPipe. ML and research: scikit-learn, NumPy, pandas, SHAP. Web and APIs: React, Next.js, Node.js, FastAPI. Data and MLOps: PostgreSQL, Supabase, Databricks, Spark, MLflow.">
 </picture>
 
-I also use **SHAP** for explainability and **GitHub Pages**, **Vercel**, and **Netlify** to publish demos.
+**Tools:** Git and GitHub · GitHub Actions · Docker · CMake and Ninja · Jupyter
 
-## Tools
+## Research & Recognition
 
-**Version control:** Git and GitHub  
-**C++ builds:** CMake and Ninja  
-**Experiments:** Jupyter notebooks
+- **ThyroXAI:** First-author [IEEE paper](https://doi.org/10.1109/AIKIIE69997.2026.11708418) on explainable prediction of thyroid cancer recurrence. Recognized as Best Paper Presenter at IEEE AIKIIE.
+- **Industry certifications:** [SRMIST School of Computing](https://lnkd.in/p/gKxcgSSF) featured me for completing ten industry certifications.
 
 ## GitHub Activity
 
-[![Public GitHub activity, October to December 2026: 18 of 31 days in October, 23 of 30 in November, and 9 of 20 in December through the 20th.](assets/activity-active-days.svg)](https://github.com/tulasiram2005#year-link-2026)
+[![GitHub activity at a glance: 50 active public days from October 1 through December 20, 2026. Two achievements: Pull Shark and YOLO.](assets/github-activity.svg)](https://github.com/tulasiram2005#year-link-2026)
 
-[Live contribution graph](https://github.com/tulasiram2005#year-link-2026) · [Achievements](https://github.com/tulasiram2005?tab=achievements)
+[Live contribution graph](https://github.com/tulasiram2005#year-link-2026) · [GitHub achievements](https://github.com/tulasiram2005?tab=achievements)
