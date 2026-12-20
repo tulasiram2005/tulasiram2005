@@ -10,26 +10,28 @@
 
 ## About Me
 
-I’m a final-year Computer Science and Engineering student at SRMIST. I like building AI tools that make it easy to see why they gave an answer and test whether it holds up. At Samsung PRISM, I worked on GenAI that runs on-device. I’m open to AI and ML engineering roles across India.
+I’m a final-year computer science student at SRMIST. I build applied AI and software and like making it clear how a result was produced. I’m open to AI and ML engineering roles across India.
 
-## Research & Recognition
+## My Journey
 
-- **ThyroXAI:** First-author [IEEE paper](https://doi.org/10.1109/AIKIIE69997.2026.11708418) on explainable prediction of thyroid cancer recurrence. Recognized as Best Paper Presenter at IEEE AIKIIE.
-- **Industry certifications:** [SRMIST School of Computing](https://lnkd.in/p/gKxcgSSF) featured me for completing ten industry certifications.
+<picture>
+  <source media="(max-width: 720px)" srcset="assets/journey-mobile.svg">
+  <img src="assets/journey-desktop.svg" width="758" alt="Four parts of my journey: build on-device AI at Samsung PRISM; research thyroid cancer recurrence through ThyroXAI; earn ten industry certifications recognized by SRMIST; lead campus teams at Hyperloopin and the Directorate of Student Affairs.">
+</picture>
+
+- **Build:** At [Samsung PRISM](https://www.linkedin.com/feed/update/urn:li:activity:7464658819734933505/), I worked with my team on an Android GenAI assistant that runs on-device.
+- **Research:** I took ThyroXAI from prototype to a first-author [IEEE paper](https://doi.org/10.1109/AIKIIE69997.2026.11708418) on explainable thyroid cancer recurrence prediction and was recognized as Best Paper Presenter at IEEE AIKIIE.
+- **Learn:** The [SRMIST School of Computing](https://lnkd.in/p/gKxcgSSF) featured me for completing ten industry certifications.
+- **Lead:** I led corporate finance and outreach for Hyperloopin and headed the Discipline domain’s event management committee at [SRMIST’s Directorate of Student Affairs](https://tulasi-ram-portfolio.vercel.app/#community).
 
 ## Tech Stack
 
 <picture>
-  <source media="(max-width: 720px)" srcset="assets/tech-ink-mobile.svg">
-  <img src="assets/tech-ink-desktop.svg" width="758" alt="LANGUAGES: Python, C++, TypeScript, JavaScript, SQL. AI &amp; AGENTS: RAG, LangGraph, CrewAI, Ollama, MediaPipe, Gemini API, Tool calling. ML &amp; EVALUATION: scikit-learn, NumPy, pandas, SHAP, Model eval, LoRA, Forecasting. WEB &amp; APIs: React, Next.js, Node.js, FastAPI, REST APIs. DATA &amp; MLOPS: PostgreSQL, Supabase, Databricks, Spark, MLflow, Text-to-SQL. BUILD &amp; DELIVERY: Git, GitHub Actions, Docker, CMake, Ninja, Jupyter, CI/CD. CLOUD STUDY &amp; CERTIFICATIONS: AWS, Azure AI, Google Cloud, Oracle Cloud">
+  <source media="(max-width: 720px)" srcset="assets/tech-journey-mobile.svg">
+  <img src="assets/tech-journey-desktop.svg" width="758" alt="LANGUAGES: Python, C++, TypeScript, JavaScript, SQL. AI &amp; AGENTS: RAG, LangGraph, CrewAI, Ollama, MediaPipe, Gemini API, Tool calling. ML &amp; EVALUATION: scikit-learn, NumPy, pandas, SHAP, Model eval, LoRA, Forecasting. WEB &amp; APIs: React, Next.js, Node.js, FastAPI, REST APIs. DATA &amp; MLOPS: PostgreSQL, Supabase, Databricks, Spark, MLflow, Text-to-SQL. BUILD &amp; DELIVERY: Git, GitHub Actions, Docker, CMake, Ninja, Jupyter, CI/CD. CLOUD STUDY &amp; CERTIFICATIONS: AWS, Azure AI, Google Cloud, Oracle Cloud">
 </picture>
 
 **See the AI tools in context:** [LangGraph and CrewAI roles](https://github.com/tulasiram2005/HealthRoute-AI-Agentic-RAG-for-Medical-Desert-Intelligence#what-is-included) · [Ollama integration notes](https://github.com/tulasiram2005/evidence-room/blob/main/docs/PROVIDERS.md) · [MediaPipe on Android](https://github.com/tulasiram2005/GENAI-Android-App-Mediapipe-Solution)
-
-## Leadership & Community
-
-- Led corporate finance and outreach for [Hyperloopin](https://tulasi-ram-portfolio.vercel.app/#community), helping the team find and approach sponsors.
-- Headed the Discipline domain’s event management committee in [SRMIST’s Directorate of Student Affairs](https://tulasi-ram-portfolio.vercel.app/#community).
 
 ## GitHub Activity
 
