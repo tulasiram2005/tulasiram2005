@@ -27,8 +27,8 @@ I’m a final-year computer science student at SRMIST. I build applied AI and so
 ## Tech Stack
 
 <picture>
-  <source media="(max-width: 720px)" srcset="assets/tech-journey-mobile.svg">
-  <img src="assets/tech-journey-desktop.svg" width="758" alt="LANGUAGES: Python, C++, TypeScript, JavaScript, SQL. AI &amp; AGENTS: RAG, LangGraph, CrewAI, Ollama, MediaPipe, Gemini API, Tool calling. ML &amp; EVALUATION: scikit-learn, NumPy, pandas, SHAP, Model eval, LoRA, Forecasting. WEB &amp; APIs: React, Next.js, Node.js, FastAPI, REST APIs. DATA &amp; MLOPS: PostgreSQL, Supabase, Databricks, Spark, MLflow, Text-to-SQL. BUILD &amp; DELIVERY: Git, GitHub Actions, Docker, CMake, Ninja, Jupyter, CI/CD. CLOUD STUDY &amp; CERTIFICATIONS: AWS, Azure AI, Google Cloud, Oracle Cloud">
+  <source media="(max-width: 720px)" srcset="assets/tech-stack-expanded-mobile.svg">
+  <img src="assets/tech-stack-expanded-desktop.svg" width="758" alt="LANGUAGES: Python, C++, TypeScript, JavaScript, SQL, Java, Bash. AI &amp; AGENTS: RAG, LangGraph, CrewAI, Ollama, MediaPipe, Gemini API, Tool calling. ML &amp; EVALUATION: PyTorch, scikit-learn, NumPy, pandas, SHAP, Model eval, LoRA, Forecasting. WEB &amp; APIs: React, Next.js, Node.js, FastAPI, REST APIs, Tailwind, Pydantic, Streamlit. DATA &amp; MLOPS: PostgreSQL, Supabase, Databricks, Spark, MLflow, Text-to-SQL, Plotly, LanceDB. BUILD &amp; DELIVERY: Git, GitHub Actions, Docker, CMake, Ninja, Jupyter, CI/CD, Vercel, Netlify. CLOUD STUDY &amp; CERTIFICATIONS: AWS, Azure AI, Google Cloud, Oracle Cloud">
 </picture>
 
 **See the AI tools in context:** [LangGraph and CrewAI roles](https://github.com/tulasiram2005/HealthRoute-AI-Agentic-RAG-for-Medical-Desert-Intelligence#what-is-included) · [Ollama integration notes](https://github.com/tulasiram2005/evidence-room/blob/main/docs/PROVIDERS.md) · [MediaPipe on Android](https://github.com/tulasiram2005/GENAI-Android-App-Mediapipe-Solution)
