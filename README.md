@@ -20,13 +20,11 @@ I’m a final-year Computer Science and Engineering student at SRMIST. I like bu
 ## Tech Stack
 
 <picture>
-  <source media="(max-width: 720px)" srcset="assets/stack-jewel-mobile.svg">
-  <img src="assets/stack-jewel-desktop.svg" width="728" alt="Languages: Python, C++, TypeScript, JavaScript, SQL. AI and agents: LangGraph, CrewAI, Ollama, MediaPipe. ML and research: scikit-learn, NumPy, pandas, SHAP. Web and APIs: React, Next.js, Node.js, FastAPI. Data and MLOps: PostgreSQL, Supabase, Databricks, Spark, MLflow.">
+  <source media="(max-width: 720px)" srcset="assets/tech-ink-mobile.svg">
+  <img src="assets/tech-ink-desktop.svg" width="758" alt="LANGUAGES: Python, C++, TypeScript, JavaScript, SQL. AI &amp; AGENTS: RAG, LangGraph, CrewAI, Ollama, MediaPipe, Gemini API, Tool calling. ML &amp; EVALUATION: scikit-learn, NumPy, pandas, SHAP, Model eval, LoRA, Forecasting. WEB &amp; APIs: React, Next.js, Node.js, FastAPI, REST APIs. DATA &amp; MLOPS: PostgreSQL, Supabase, Databricks, Spark, MLflow, Text-to-SQL. BUILD &amp; DELIVERY: Git, GitHub Actions, Docker, CMake, Ninja, Jupyter, CI/CD. CLOUD STUDY &amp; CERTIFICATIONS: AWS, Azure AI, Google Cloud, Oracle Cloud">
 </picture>
 
 **See the AI tools in context:** [LangGraph and CrewAI roles](https://github.com/tulasiram2005/HealthRoute-AI-Agentic-RAG-for-Medical-Desert-Intelligence#what-is-included) · [Ollama integration notes](https://github.com/tulasiram2005/evidence-room/blob/main/docs/PROVIDERS.md) · [MediaPipe on Android](https://github.com/tulasiram2005/GENAI-Android-App-Mediapipe-Solution)
-
-**Tools:** Git and GitHub · GitHub Actions · Docker · CMake and Ninja · Jupyter
 
 ## Leadership & Community
 
