@@ -18,7 +18,9 @@ I’m a final-year Computer Science and Engineering student at SRMIST. I like bu
 
 ## Tech Stack
 
-![Languages: Python, C++, TypeScript, JavaScript and SQL. AI and ML: scikit-learn, NumPy, pandas, SHAP and MediaPipe. Web and APIs: React, Next.js, Node.js and FastAPI. Data: PostgreSQL and Supabase.](assets/tech-stack.svg)
+![Technology logos by group: Python, C++, TypeScript and JavaScript; scikit-learn, NumPy, pandas and MediaPipe; React, Next.js, Node.js and FastAPI; PostgreSQL, Supabase and SQL.](assets/tech-stack-logos.svg)
+
+I also use **SHAP** for explainability and **GitHub Pages**, **Vercel**, and **Netlify** to publish demos.
 
 ## Tools
 
